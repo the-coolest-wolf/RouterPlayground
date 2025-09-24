@@ -8,8 +8,9 @@ export default function App() {
   return (
     <View style={styles.container}>
       <Text>Open up index.js to start working on your app!</Text>
-      <LinkButton page= "spyro"/>
-      <LinkButton page= "watershipdown"/>
+      <LinkButton page= "spyro" title= "skylands!"/>
+      <LinkButton page= "watershipdown" title= "englands!"/>
+      <LinkButton page= "crabs" title= "crab raves!"/>
     </View>
   );
 }
