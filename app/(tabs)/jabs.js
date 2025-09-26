@@ -1,7 +1,27 @@
 import { StatusBar } from 'expo-status-bar';
-import { Pressable, StyleSheet, Text, View, Alert } from 'react-native';
+import { Pressable, StyleSheet, Text, View, Alert, Linking } from 'react-native';
 import {Link} from 'expo-router'
 import LinkButton from '../../components/LinkButton';
+import React, {useCallback} from 'react';
+
+
+
+
+const supportedURL = 'https://www.paypal.com/us/home'
+
+const OpenURLButton = ({url, children}) => {
+  const handlePress = useCallback(async () => {
+    const supported = await Linking.canOpenURL(url);
+
+    if (supported) {
+      await Linking.openURL(url);
+    } else {
+      Alert.alert(`Don't know how to open this URL: ${url}`);
+    }
+  }, [url]);
+
+  return <Button title={children} onPress={handlePress} />;
+};
 
 export default function App() {
   return (
@@ -9,7 +29,7 @@ export default function App() {
       <Pressable onPress={() => {
         Alert.alert("Virus Detected!", "Click 'Help' To Remove The Virus.    Note: The removal will cost you 20 dollars", [
           {text:"Cancel", onPress: () => {
-            //Text: "Clean"
+            <OpenURLButton url={supportedURL}>open the URL?</OpenURLButton>
           }},
           {text: "Help", onPress: () => {
             Alert.alert("The Payment Was Made","Have A Great Day!")

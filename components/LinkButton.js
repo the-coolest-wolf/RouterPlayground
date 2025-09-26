@@ -2,11 +2,11 @@ import { StatusBar } from 'expo-status-bar';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import {Link} from 'expo-router'
 
-export default function LinkButton({page}) {
+export default function LinkButton({page, title}) {
   return (
     <View style={styles.container}>
       
-      <Link href={page}> change page</Link>
+      <Link style={styles.lincolnLogs} href={page}>{title}</Link>
     </View>
   );
 }
@@ -23,6 +23,8 @@ const styles = StyleSheet.create({
     borderRadios: 2,
   },
   lincolnLogs: {
-
+    alignSelf: "center",
+    justifyContent: "center",
+    fontSize: 40,
   }
 });

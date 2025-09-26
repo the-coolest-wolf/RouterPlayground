@@ -3,13 +3,12 @@ import { StyleSheet, Text, View } from 'react-native';
 import {Link} from 'expo-router'
 import LinkButton from '../../components/LinkButton';
 
+
+
+
 export default function App() {
   return (
-    <View style={styles.container}>
-      <Text>HI!</Text>
-      <StatusBar style="auto" />
-      <Link href="/"> Go to the land of computers</Link>
-      <Link href="spyro"> Go to the skylands</Link>
+    <View>
 
     </View>
   );

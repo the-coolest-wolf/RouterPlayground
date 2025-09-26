@@ -10,7 +10,7 @@ export default function App() {
       <Text>Open up index.js to start working on your app!</Text>
       <LinkButton page= "spyro" title= "skylands!"/>
       <LinkButton page= "watershipdown" title= "englands!"/>
-      <LinkButton page= "crabs" title= "crab raves!"/>
+      <LinkButton page= "crabs" title= "Raves!"/>
     </View>
   );
 }
