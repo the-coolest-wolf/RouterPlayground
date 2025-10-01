@@ -23,16 +23,181 @@ const OpenURLButton = ({url, children}) => {
   return <Button title={children} onPress={handlePress} />;
 };
 
+let q=false;
+
 export default function App() {
   return (
     <View style={styles.container}>
       <Pressable onPress={() => {
         Alert.alert("Virus Detected!", "Click 'Help' To Remove The Virus.    Note: The removal will cost you 20 dollars", [
           {text:"Cancel", onPress: () => {
-            <OpenURLButton url={supportedURL}>open the URL?</OpenURLButton>
+            Alert.alert("Virus Detected!", "Click 'Help' To Remove The Virus.    Note: The removal will cost you 20 dollars", [
+          {text:"Cancel", onPress: () => {
+            Alert.alert("Virus Detected!", "Click 'Help' To Remove The Virus.    Note: The removal will cost you 20 dollars", [
+          {text:"Cancel", onPress: () => {
+            Alert.alert("Virus Detected!", "Click 'Help' To Remove The Virus.    Note: The removal will cost you 20 dollars", [
+          {text:"Cancel", onPress: () => {
+            Alert.alert("Virus Detected!", "Click 'Help' To Remove The Virus.    Note: The removal will cost you 20 dollars", [
+          {text:"Cancel", onPress: () => {
+            Alert.alert("Virus Detected!", "Click 'Help' To Remove The Virus.    Note: The removal will cost you 20 dollars", [
+          {text:"Cancel", onPress: () => {
+            Alert.alert("Virus Detected!", "Click 'Help' To Remove The Virus.    Note: The removal will cost you 20 dollars", [
+          {text:"Cancel", onPress: () => {
+            Alert.alert("Virus Detected!", "Click 'Help' To Remove The Virus.    Note: The removal will cost you 20 dollars", [
+          {text:"Cancel", onPress: () => {
+            Alert.alert("Virus Detected!", "Click 'Help' To Remove The Virus.    Note: The removal will cost you 20 dollars", [
+          {text:"Cancel", onPress: () => {
+            Alert.alert("Virus Detected!", "Click 'Help' To Remove The Virus.    Note: The removal will cost you 20 dollars", [
+          {text:"Cancel", onPress: () => {
+            Alert.alert("Virus Detected!", "Click 'Help' To Remove The Virus.    Note: The removal will cost you 20 dollars", [
+          {text:"Cancel", onPress: () => {
+            Alert.alert("Virus Detected!", "Click 'Help' To Remove The Virus.    Note: The removal will cost you 20 dollars", [
+          {text:"Cancel", onPress: () => {
+            
           }},
           {text: "Help", onPress: () => {
-            Alert.alert("The Payment Was Made","Have A Great Day!")
+            Linking.openURL(supportedURL)
+            Alert.alert("Please wait a moment and then enter the 20 dollars to account'adjfak12aad'","",[
+{
+                text:"Ok",
+                onPress: () => {
+                Alert.alert("The Payment Was Made","Have A Great Day!")
+                }
+              }            ]);
+            
+          }}
+        ]);
+          }},
+          {text: "Help", onPress: () => {
+            Linking.openURL(supportedURL)
+            Alert.alert("Please wait a moment and then enter the 20 dollars to account'adjfak12aad'","",[
+{
+                text:"Ok",
+                onPress: () => {
+                Alert.alert("The Payment Was Made","Have A Great Day!")
+                }
+              }            ]);
+          }}
+        ]);
+          }},
+          {text: "Help", onPress: () => {
+            Linking.openURL(supportedURL)
+            Alert.alert("Please wait a moment and then enter the 20 dollars to account'adjfak12aad'","",[
+{
+                text:"Ok",
+                onPress: () => {
+                Alert.alert("The Payment Was Made","Have A Great Day!")
+                }
+              }            ]);
+          }}
+        ]);
+          }},
+          {text: "Help", onPress: () => {
+            Linking.openURL(supportedURL)
+            Alert.alert("Please wait a moment and then enter the 20 dollars to account'adjfak12aad'","",[
+{
+                text:"Ok",
+                onPress: () => {
+                Alert.alert("The Payment Was Made","Have A Great Day!")
+                }
+              }            ]);
+          }}
+        ]);
+          }},
+          {text: "Help", onPress: () => {
+            Linking.openURL("https://www.youtube.com/watch?v=bE4C8a48o1E")
+            Alert.alert("Please wait a moment and then enter the 20 dollars to account'adjfak12aad'","",[
+{
+                text:"Ok",
+                onPress: () => {
+                Alert.alert("The Payment Was Made","Have A Great Day!")
+                }
+              }            ]);
+          }}
+        ]);
+          }},
+          {text: "Help", onPress: () => {
+            Linking.openURL(supportedURL)
+            Alert.alert("Please wait a moment and then enter the 20 dollars to account'adjfak12aad'","",[
+{
+                text:"Ok",
+                onPress: () => {
+                Alert.alert("The Payment Was Made","Have A Great Day!")
+                }
+              }            ]);
+          }}
+        ]);
+          }},
+          {text: "Help", onPress: () => {
+            Linking.openURL(supportedURL)
+            Alert.alert("Please wait a moment and then enter the 20 dollars to account'adjfak12aad'","",[
+{
+                text:"Ok",
+                onPress: () => {
+                Alert.alert("The Payment Was Made","Have A Great Day!")
+                }
+              }            ]);
+          }}
+        ]);
+          }},
+          {text: "Help", onPress: () => {
+            Linking.openURL(supportedURL)
+            Alert.alert("Please wait a moment and then enter the 20 dollars to account'adjfak12aad'","",[
+{
+                text:"Ok",
+                onPress: () => {
+                Alert.alert("The Payment Was Made","Have A Great Day!")
+                }
+              }            ]);
+          }}
+        ]);
+          }},
+          {text: "Help", onPress: () => {
+            Linking.openURL(supportedURL)
+            Alert.alert("Please wait a moment and then enter the 20 dollars to account'adjfak12aad'","",[
+              {
+                text:"Ok",
+                onPress: () => {
+                Alert.alert("The Payment Was Made","Have A Great Day!")
+                }
+              }
+            ]);
+          }}
+        ]);
+          }},
+          {text: "Help", onPress: () => {
+            Linking.openURL(supportedURL)
+            Alert.alert("Please wait a moment and then enter the 20 dollars to account'adjfak12aad'","",[
+{
+                text:"Ok",
+                onPress: () => {
+                Alert.alert("The Payment Was Made","Have A Great Day!")
+                }
+              }            ]);
+          }}
+        ]);
+          }},
+          {text: "Help", onPress: () => {
+            Linking.openURL(supportedURL)
+            Alert.alert("Please wait a moment and then enter the 20 dollars to account'adjfak12aad'","",[
+{
+                text:"Ok",
+                onPress: () => {
+                Alert.alert("The Payment Was Made","Have A Great Day!")
+                }
+              }            ]);
+          }}
+        ]);
+          }},
+          {text: "Help", onPress: () => {
+            Linking.openURL(supportedURL)
+            Alert.alert("Please wait a moment and then enter the 20 dollars to account'adjfak12aad'","",[
+{
+                text:"Ok",
+                onPress: () => {
+                Alert.alert("The Payment Was Made","Have A Great Day!")
+                }
+              }            ]);
           }}
         ]);
       }}>
