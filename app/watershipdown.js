@@ -2,6 +2,7 @@ import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
 import {Link} from 'expo-router'
 import LinkButton from '../components/LinkButton';
+import myColors from '../constants/colorsheet';
 
 export default function App() {
   return (
@@ -18,7 +19,7 @@ export default function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#3800a1ff',
+    backgroundColor: myColors.headerBackground,
     alignItems: 'center',
     justifyContent: 'center',
   },

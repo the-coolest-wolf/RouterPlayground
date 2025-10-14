@@ -3,6 +3,7 @@ import { Pressable, StyleSheet, Text, View, Alert, Linking } from 'react-native'
 import {Link} from 'expo-router'
 import LinkButton from '../../components/LinkButton';
 import React, {useCallback} from 'react';
+import myColors from '../Constants/Colorsheet';
 
 
 
@@ -211,7 +212,7 @@ export default function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#f7b337ff',
+    backgroundColor: myColors.primary,
     alignItems: 'center',
     justifyContent: 'center',
   },
